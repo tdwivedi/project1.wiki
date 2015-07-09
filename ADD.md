@@ -5,12 +5,13 @@ My app will help families complete necessary chores throughout the week by deleg
 This app is targeted to a large range of ages, from as young as 10 to 45/50; basically as long as kids are teenagers and still living with their parents, just to make sure one parent is not ending up doing everything, and giving kids some responsibility as well.
 This app can be used every day for most people and can be updated with new tasks on a designated day like Saturday.
 
-**Experience**
+**Experience**  
 New users would first sign in or sign up using their name, phone number, and email. Then they can either join a group or create a new group after which they are taken to a screen with the group name and the list of the members. If you click on a member, you see each person's tasks for the week, an edit option, and a request for exchange option as well as the date/location(if necessary) for when the task should be done. Once a user completes a task, that will be checkmarked and then deleted at the end of the week and then new tasks will be assigned again.
 
 **Technical**  
 External Services  
-- can't think of any major ones as of now
+- Parse
+- Bonds/convenience kit
 - Facebook login (maybe)  
 
 Screens  
@@ -23,7 +24,10 @@ Views/View Controllers/Classes
 - user class
 - group class
 - task class
-- more
+- table views
+- login view
+- groups view
+- task view
 
 Data Models  
 - users
