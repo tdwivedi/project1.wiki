@@ -41,3 +41,5 @@ Week 5: Finish up leftovers from week 4 and focus on how the group itself will w
 Week 6: finish up leftovers from week 5 and focus a lot on ui and design  
 Week 7: touching up on some last things and trying to ship to the app store near the end of the week  
 Week 8: editing and focusing on presenting the app  
+
+I plan on making this app work for people like college students in dorms or apartments or for friends who are planning something in order to easily delegate tasks. I wanted to start off with household chores as a base before expanding.
